@@ -1,0 +1,47 @@
+cmake_minimum_required(VERSION 4.1)
+project(OOP)
+
+set(CMAKE_CXX_STANDARD 20)
+add_executable(OOP
+        main.cpp
+        Core/Prompt.h
+        Core/Prompt.cpp
+        Readers/Reader.h
+        Readers/ConsoleReader.h
+        Readers/Reader.cpp
+        Instructions/Command.h
+        Instructions/WcComm.h
+        Instructions/TimeComm.h
+        Instructions/EchoComm.h
+        Instructions/DateComm.h
+        Instructions/PromptComm.h
+        Instructions/TouchComm.h
+        Instructions/TruncateComm.h
+        Instructions/RmComm.h
+        Core/Lexer.h
+        Core/Parser.h
+        Core/Token.h
+        Core/Lexer.cpp
+        Exceptions/ProgramException.h
+        Exceptions/LexicalException.h
+        Core/Parser.cpp
+        Exceptions/SyntaxException.h
+        Exceptions/SemanticException.h
+        Instructions/EchoComm.cpp
+        Instructions/DateComm.cpp
+        Instructions/TimeComm.cpp
+        Instructions/WcComm.cpp
+        Instructions/PromptComm.cpp
+        Instructions/TouchComm.cpp
+        Instructions/TruncateComm.cpp
+        Exceptions/SystemException.h
+        Instructions/RmComm.cpp
+        Instructions/HeadComm.h
+        Instructions/HeadComm.cpp
+        Instructions/TrComm.h
+        Instructions/TrComm.cpp
+        Instructions/BatchComm.h
+        Instructions/BatchComm.cpp
+        Core/Interpreter.cpp
+        Core/Interpreter.h
+)
